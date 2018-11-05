@@ -1,0 +1,1 @@
+Calling the function returns an integer, the window height (in pixels).
