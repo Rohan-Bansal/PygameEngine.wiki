@@ -25,4 +25,16 @@ hello = text("Hello World", 40, orange, 400, 500)
 `def destroy(self)`
 - deletes the text variable
 
+### Variables
+
+`self.textFont`
+- text variable's font and size (set to Free Sans Bold)
+
+`self.textString`, `self.size`, `self.color`, `self.x`, `self.y`
+- respective parameters and coordinates
+
+`self.visible`
+- visibility of the text
+
+
 
