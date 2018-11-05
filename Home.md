@@ -15,7 +15,7 @@ from AppEngine import *
 3. Create a while loop as follows:
 ```python
 while True:
-    gameLoop(sprite/color)
+    gameLoop(spriteOrColor)
 ```
 
 In between steps 2 and 3, you can:
