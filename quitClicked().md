@@ -1,0 +1,1 @@
+A function that quits the application if a `quit` action is done.
